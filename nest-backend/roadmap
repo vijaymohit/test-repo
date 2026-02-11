@@ -1,0 +1,158 @@
+🧭 NestJS Next Topics Roadmap
+✅ 1️⃣ Validation & Pipes (short but IMPORTANT)
+
+Tum already start kar chuke ho 👍
+Ab thoda aur deep:
+
+ValidationPipe
+
+Custom Pipes
+
+ParseIntPipe
+
+👉 Real APIs me har request yahin se safe hoti hai
+
+🔐 2️⃣ Authentication & Authorization (VERY IMPORTANT)
+
+🔥 Must learn
+
+Topics:
+
+JWT authentication
+
+Login / Signup
+
+Guards
+
+@UseGuards()
+
+Role-based access
+
+👉 Ye cheez har project me hoti hai
+
+🗄️ 3️⃣ Database Integration
+
+Ab in-memory array se aage badho 😄
+
+Choose one:
+
+TypeORM (beginner friendly)
+
+Prisma (modern & fast)
+
+Topics:
+
+Entity / Schema
+
+Repository
+
+Migrations
+
+Relations (OneToMany, ManyToOne)
+
+🧠 4️⃣ Exception Handling
+
+Clean error handling ke liye:
+
+HttpException
+
+BadRequestException
+
+Custom Exception Filters
+
+🧩 5️⃣ Interceptors
+
+Advanced but powerful:
+
+Response transform
+
+Logging
+
+Timing
+
+Hide sensitive data
+
+⚙️ 6️⃣ Config & Environment
+
+Production ke liye:
+
+@nestjs/config
+
+.env files
+
+Environment based configs
+
+📂 7️⃣ File Upload
+
+Very common real-world feature:
+
+multer
+
+Image upload
+
+Validation
+
+🔄 8️⃣ Pagination, Sorting, Filtering
+
+APIs ko professional banata hai:
+
+Query params
+
+Pipes
+
+Reusable pagination DTO
+
+🧪 9️⃣ Testing
+
+Thoda boring but important:
+
+Unit testing
+
+E2E testing
+
+Jest
+
+🚀 10️⃣ Deployment & Production
+
+Last but REAL GAME:
+
+Docker
+
+CI/CD
+
+PM2
+
+Nginx
+
+🧠 Suggested Learning Order (Simple)
+DTO → Validation → Auth → DB → Guards → Exceptions
+→ Interceptors → Config → Pagination → Upload → Deploy
+
+🎯 My Honest Advice
+
+Agar tum beginner se job-ready banna chahte ho:
+
+JWT Auth ✔
+
+Database (Prisma) ✔
+
+Guards + Roles ✔
+
+Pagination ✔
+
+Bas itna aata ho → 95% NestJS projects handle ho jaate hain
+
+Agar chaho to main:
+
+JWT auth complete example bana doon
+
+Nest + Prisma project structure dikha doon
+
+Interview questions roadmap bana doon
+
+Bas batao tum kis level pe ho:
+1️⃣ Student / Beginner
+2️⃣ Working dev
+3️⃣ Job preparation
+
+Main us level ke hisaab se next step start kara deta hoon 😄
